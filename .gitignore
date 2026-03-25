@@ -1,0 +1,20 @@
+# Compilación
+bin/
+obj/
+
+# Base de datos
+*.db
+*.db3
+*.sqlite
+
+# Configuración
+*.user
+*.suo
+appsettings.Development.json
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
